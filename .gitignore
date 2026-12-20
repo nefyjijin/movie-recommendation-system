@@ -1,16 +1,21 @@
-# Python cache files 
+# Python
 __pycache__/
 *.py[cod]
-
-# Virtual environments
-.venv/
-venv/
+*$py.class
+*.so
+.Python
 env/
+venv/
+.venv/
 
-# Jupyter Notebook checkpoints
+# Jupyter Notebook
 .ipynb_checkpoints/
 
-# OS & Editor clutter
+# Streamlit
+.streamlit/secrets.toml
+
+# IDEs & OS
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
-.vscode/
