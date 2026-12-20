@@ -73,3 +73,6 @@ movie_recommendation_system/
 ## 📊 Dataset
 
 - **TMDB 5000 Movie Dataset** (`tmdb_5000_movies.csv`), containing metadata such as movie titles, plot overviews, genres, and keywords across ~4,800 films.
+
+🔗 **Live App:** [Launch Movie Recommendation System on Streamlit](https://nefyjijin-movie-recommendation-system-app-tf2lon.streamlit.app)
+
